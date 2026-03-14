@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 💼 Portfólio Pessoal
 
-## Getting Started
+Este repositório contém o código-fonte do meu portfólio pessoal, desenvolvido para apresentar projetos, experiências e tecnologias que utilizo no desenvolvimento de software.
 
-First, run the development server:
+O site reúne aplicações, experimentos e sistemas desenvolvidos ao longo da minha jornada em Ciência da Computação, com foco em desenvolvimento web moderno, boas práticas de engenharia de software e construção de interfaces eficientes.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 🚀 Objetivo
+
+O objetivo deste portfólio é centralizar e apresentar meus principais projetos, demonstrando habilidades em:
+
+* Desenvolvimento web moderno
+* Estruturação de aplicações escaláveis
+* Integração de APIs
+* Boas práticas de código e arquitetura
+
+Além de servir como uma vitrine profissional para recrutadores, colaboradores e outros desenvolvedores interessados nos projetos.
+
+## 🛠️ Tecnologias Utilizadas
+
+Algumas das principais tecnologias utilizadas no desenvolvimento do site:
+
+* **React**
+* **TypeScript**
+* **Next.js**
+* **Tailwind CSS**
+* **JavaScript**
+
+## 📂 Estrutura do Projeto
+
+```
+src
+ ├── components   # Componentes reutilizáveis
+ ├── pages / app  # Páginas da aplicação
+ ├── utils        # Funções utilitárias
+ ├── assets       # Imagens e recursos estáticos
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📌 Projetos em Destaque
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+O portfólio apresenta alguns projetos desenvolvidos durante estudos e experiências acadêmicas, incluindo:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+* Sistemas web
+* APIs
+* Projetos experimentais
+* Aplicações voltadas para resolução de problemas reais
 
-## Learn More
+Cada projeto contém descrição, tecnologias utilizadas e links para visualização ou repositório.
 
-To learn more about Next.js, take a look at the following resources:
+## 🌐 Acesse o Portfólio
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Você pode visualizar o portfólio online através do link:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+https://seu-site.com
+```
 
-## Deploy on Vercel
+## 📫 Contato
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Caso queira entrar em contato ou saber mais sobre os projetos:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* GitHub: https://github.com/seu-usuario
+* LinkedIn: https://linkedin.com/in/seu-perfil
+
+---
+
+⭐ Se você gostou do projeto ou achou útil, considere deixar uma estrela no repositório.
