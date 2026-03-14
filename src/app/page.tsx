@@ -5,15 +5,26 @@ import { TitleSection } from "./title-section";
 import { Card, CardTech } from "@/components/card"
 import ProfileImg from "@/components/profile-img";
 import { downloadPDF } from "@/utils/profile-pdf";
+import projects from "@/data/projects.json"
+import { Project } from "@/types/projects"
+import ProjectsCarousel from "@/components/ProjectsCarousel"
+import { AnimatedSection, AnimatedTitle } from "@/components/animated/AnimatedSection"
+import { container, item, title, fadeUp, textLeft, containerRoute } from "@/components/animated/animations"
 
 export default function Home() {
   return (
     <div>
       <main className="flex gradient-mesh">
+        <AnimatedSection className="max-w-7x1 mx-auto" variants={fadeUp}>
         <section id="home" className="max-w-7xl mx-auto px-6 py-20 md:py-32 grid md:grid-cols-2 items-center gap-12">
           <div className="order-2 md:order-1 space-y-8">
-            <h1 className="text-6xl md:text-8xl font-display font-bold">Hi, I`m <span className="text-primary">Kelvyn</span></h1>
-            <p className="text-2xl font-semibold">Full stack developer crafting high-performance digital experiences with precision and minimalism.</p>
+            <AnimatedTitle variants={title} className="text-6xl md:text-8xl font-display font-bold">
+              Hi, I`m <span className="text-primary">Kelvyn</span>
+            </AnimatedTitle>
+            
+            <AnimatedSection variants={textLeft}>
+              <p className="text-2xl font-semibold">Full stack developer crafting high-performance digital experiences with precision and minimalism.</p>
+            </AnimatedSection>
             <div className="flex gap-8">
               <button className="text-lg font-semibold bg-primary px-8 py-2 rounded-full hover:shadow-lg hover:shadow-primary/20 transition-all hover:-translate-y-1">
                 View Projects
@@ -24,7 +35,7 @@ export default function Home() {
             </div>
           </div>
           
-          <div className="order-1 md:order-2 flex justify-center">
+          <AnimatedSection variants={containerRoute} className="order-1 md:order-2 flex justify-center">
             <div className="relative w-full max-w-md aspect-square">
               <div className="absolute inset-0 bg-primary/10 rounded-[3rem] rotate-6"></div>
               <div className="absolute inset-0 rounded-[3rem] border-2 border-primary/20 -rotate-4"></div>
@@ -32,57 +43,29 @@ export default function Home() {
                 <ProfileImg/>
               </div>
             </div>
-          </div>
+          </AnimatedSection>
         </section>
+        </AnimatedSection>
       </main>
       {/* Seção de Projetos */}
       <section id="projects" className="py-24 bg-white dark:bg-slate-950 transition-colors">
         <div className="max-w-7xl mx-auto px-6">
-          <div className="flex items-center justify-between mb-12">
+          <div className="flex items-center justify-between mb-2">
             <div>
               <TitleSection
                 title="Projects"
               />
             </div>
-            <div>
-              <button className="p-2 cursor-pointer hover:bg-slate-900/10 dark:hover:bg-slate-50/10 rounded-full">
-                <i className="las la-angle-left la-2x"></i>
-              </button>
-              <button className="p-2 cursor-pointer hover:bg-slate-900/10 dark:hover:bg-slate-50/10 rounded-full">
-                <i className="las la-angle-right la-2x"></i>
-              </button>
-            </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <CardProject
-             src="https://media.licdn.com/dms/image/v2/D4D2DAQFtpflVHDe33Q/profile-treasury-image-shrink_800_800/B4DZlsab.FH0AY-/0/1758460494557?e=1773601200&v=beta&t=wkwKuM0R7kSyTJv_gK7L9J2hShmh_3ld80DY-tNr5S4"
-             src_alt="CuraSys-pro API"
-             title="CuraSys-pro API"
-             technologies={["Python", "API REST", "Flesk", "Docker", "PostgreSQL", "Postman"]}
-             description="API desenvolvida com Flask para fins de estudo e aprimoramento em back-end. Implementa rotas, autenticação, integração com banco de dados e testes com Postman"
-             link="https://github.com/Kelvinl14/CuraSys-pro-API"
-            />
-            <CardProject
-              title="Systock"
-              description="Um sistema de armazenamento de produtos em estoque, com total reatriabilidade das movimentações de estoque."
-              src_alt="System of stock"
-              src="https://res.cloudinary.com/ddqtboh9f/image/upload/v1771022492/Captura_de_tela_2025-12-13_124030_orllk9.png"
-              technologies={["React", "next js", "FastAPI", "postgreesql"]}
-              link="https://github.com/Kelvinl14/Systock"
-            />
-            <CardProject
-              title="V Semana da Computação"
-              description="O projeto foi criado com foco na apresentação do evento ao usuário com design moderno e responsivo."
-              src_alt="V Semana da Computação"
-              src="https://media.licdn.com/dms/image/v2/D4D2DAQFpmmKM2g4wOQ/profile-treasury-image-shrink_1920_1920/B4DZdQOqsoHAAg-/0/1749397712394?e=1773601200&v=beta&t=8UT5S8Aj3vmHWrVRxpN8lLKPLrGtmHkpOvj_3j9Txzc"
-              technologies={["TypeScript", "Tailwind CSS", "Vite", "Git", "GitHub"]}
-              link="https://www.semanacomputacao.com.br/"
-            />
+          <div className="mb-12">
+            <ProjectsCarousel projects={projects} />
           </div>
+
         </div>  
       </section>
       {/* Seção Sobre min */}
+      <AnimatedSection variants={container}>
       <section id="about" className="py-24 ">
         <div className="max-w-7xl mx-auto px-6">
           <TitleSection
@@ -91,7 +74,7 @@ export default function Home() {
           <div className="grid gap-18 md:grid-cols-2">
             <div className="grid gap-8">
               <p>
-                Olá! Eu sou o Kelvyn, estudante de Ciência da Computação no Instituto Federal do Maranhão (IFMA), Campus Caxias. Minha paixão é criar soluções que integrem bom front-end, UX agradável, e back-ends robustos, e estou sempre aprendendo para crescer em ambos os lados do desenvolvimento.
+                Hello! I’m Kelvyn, a computer science student at the Federal Institute of Maranhão (IFMA), Caxias Campus. My passion is creating solutions that combine solid front-end development, a pleasant user experience, and robust back-ends, and I’m always learning to improve my skills on both sides of development.
               </p>
               <div className="grid gap-8 sm:grid-cols-2">
                 <CardTech
@@ -110,8 +93,8 @@ export default function Home() {
                   icon="las la-palette text-primary"
                 />
                 <CardTech
-                  title="Segurity"
-                  description="agaga, shsrh, sdhs"
+                  title="Security"
+                  description="Autenticação JWT, OAuth, CORS"
                   icon="las la-shield-alt"
                 />
               </div>
@@ -133,7 +116,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+      </AnimatedSection>
       {/* Footer */}
+      <AnimatedSection variants={item}>
       <section id="footer" className="pt-24 bg-white dark:bg-slate-950 transition-colors">
         <footer className="py-12 border-t border-slate-200 dark:border-slate-800">
           <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
@@ -141,14 +126,15 @@ export default function Home() {
                               © 2026 Kelvyn. All rights reserved.
                           </div>
           <div className="flex gap-8">
-          <a className="text-slate-400 hover:text-primary transition-colors" href="#">GitHub</a>
-          <a className="text-slate-400 hover:text-primary transition-colors" href="#">LinkedIn</a>
-          <a className="text-slate-400 hover:text-primary transition-colors" href="#">Twitter</a>
-          <a className="text-slate-400 hover:text-primary transition-colors" href="#">Instagram</a>
+          <a className="text-slate-400 hover:text-primary transition-colors" href="https://github.com/Kelvinl14" target="_blank">GitHub</a>
+          <a className="text-slate-400 hover:text-primary transition-colors" href="https://www.linkedin.com/in/kelvyn-le%C3%B4ncio-andrade-lima-11701b282/" target="_blank">LinkedIn</a>
+          <a className="text-slate-400 hover:text-primary transition-colors" href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=kermerlima10@gmail.com" target="_blank">Email</a>
+          <a className="text-slate-400 hover:text-primary transition-colors" href="https://www.instagram.com/kelvyn.andrade/" target="_blank">Instagram</a>
           </div>
           </div>
         </footer>
       </section>
+      </AnimatedSection>
     </div>
   );
 }

@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "CuraSys-pro API",
+    "description": "An API developed using Flask for educational and back-end development purposes. It implements routes, authentication, database integration, and testing with Postman.",
+    "image": "https://media.licdn.com/dms/image/v2/D4D2DAQFtpflVHDe33Q/profile-treasury-image-shrink_800_800/B4DZlsab.FH0AY-/0/1758460494557?e=1773601200&v=beta&t=wkwKuM0R7kSyTJv_gK7L9J2hShmh_3ld80DY-tNr5S4",
+    "image_alt": "CuraSys-pro API",
+    "technologies": [
+      "Python",
+      "API REST",
+      "Flask",
+      "Docker",
+      "PostgreSQL",
+      "Postman"
+    ],
+    "link": "https://github.com/Kelvinl14/CuraSys-pro-API"
+  },
+  {
+    "id": 2,
+    "title": "Systock",
+    "description": "A stock management system, with total reassignment of stock movements.",
+    "image": "https://res.cloudinary.com/ddqtboh9f/image/upload/v1771022492/Captura_de_tela_2025-12-13_124030_orllk9.png",
+    "image_alt": "System of stock",
+    "technologies": [
+      "React",
+      "Next.js",
+      "FastAPI",
+      "PostgreSQL"
+    ],
+    "link": "https://github.com/Kelvinl14/Systock"
+  },
+  {
+    "id": 3,
+    "title": "V Semana da Computação",
+    "description": "The project was created with the focus of presenting the event to the user with a modern and responsive design.",
+    "image": "https://media.licdn.com/dms/image/v2/D4D2DAQFpmmKM2g4wOQ/profile-treasury-image-shrink_1920_1920/B4DZdQOqsoHAAg-/0/1749397712394?e=1773601200&v=beta&t=8UT5S8Aj3vmHWrVRxpN8lLKPLrGtmHkpOvj_3j9Txzc",
+    "image_alt": "V Semana da Computação",
+    "technologies": [
+      "TypeScript",
+      "Tailwind CSS",
+      "Vite",
+      "Git",
+      "GitHub"
+    ],
+    "link": "https://www.semanacomputacao.com.br/"
+  }
+]

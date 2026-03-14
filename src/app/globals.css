@@ -22,6 +22,10 @@
 /* Configuração do Dark Mode por Classe */
 @custom-variant dark (&:where(.dark, .dark *));
 
+html {
+  scroll-behavior: smooth;
+}
+
 .gradient-mesh {
   background-color: #f8fafc;
   background-image: 

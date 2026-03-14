@@ -19,7 +19,7 @@ export function CardProject({src, src_alt, title, description, technologies, lin
                     {technologies && technologies.length > 0 && (
                         <div className="flex flex-wrap gap-2 mb-3">
                             {technologies.map((tech, index) => (
-                                <span key={index} className="px-2 py-1 bg-slate-200 dark:bg-slate-700 text-[10px] font-bold uppercase rounded whitespace-nowrap">{tech}</span>
+                                <span key={index} translate="no" className="px-2 py-1 bg-slate-200 dark:bg-slate-700 text-[10px] font-bold uppercase rounded whitespace-nowrap">{tech}</span>
                             ))}
                         </div>
                     )
@@ -34,7 +34,9 @@ export function CardProject({src, src_alt, title, description, technologies, lin
                 {link && (
                     <div className="mt-auto">
                         <a className="inline-flex items-center text-sm font-semibold text-primary group-hover:underline" href={link} target="_blank">
-                            View Details <span className="material-symbols-outlined text-sm ml-1">arrow_forward</span>
+                            View Details <span 
+                            translate="no"
+                            className="material-symbols-outlined text-sm ml-1">arrow_forward</span>
                         </a>
                     </div>
                     
