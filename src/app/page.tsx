@@ -40,13 +40,13 @@ export default function Home() {
               <span className="inline-flex items-center gap-2"><CheckCircle2 size={17} className="text-primary" /> Projetos reais</span><span className="inline-flex items-center gap-2"><CheckCircle2 size={17} className="text-primary" /> Código limpo</span><span className="inline-flex items-center gap-2"><CheckCircle2 size={17} className="text-primary" /> Design responsivo</span>
             </div>
           </AnimatedSection>
-          <AnimatedSection variants={fadeUp} className="relative mx-auto w-full max-w-md md:max-w-none">
+          {/* <AnimatedSection variants={fadeUp} className="relative mx-auto w-full max-w-md md:max-w-none">
             <div className="absolute -inset-5 rounded-[2.75rem] bg-primary/10 blur-2xl" />
             <div className="relative overflow-hidden rounded-[2rem] border border-white/70 bg-white/55 p-3 shadow-2xl shadow-slate-900/10 backdrop-blur dark:border-slate-700/60 dark:bg-slate-900/50">
               <ProfileImg />
               <div className="absolute bottom-7 left-7 right-7 rounded-2xl border border-white/70 bg-white/90 p-4 shadow-lg backdrop-blur dark:border-slate-700 dark:bg-slate-950/90"><p className="font-display text-lg font-extrabold text-slate-950 dark:text-white">Kelvyn Leôncio</p><p className="mt-1 text-sm text-slate-600 dark:text-slate-400">Full Stack Developer · IFMA</p></div>
             </div>
-          </AnimatedSection>
+          </AnimatedSection> */}
         </div>
       </section>
 
