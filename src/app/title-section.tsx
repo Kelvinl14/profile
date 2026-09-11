@@ -1,38 +1,4 @@
-import { AnimatedTitle, AnimatedSection } from "@/components/animated/AnimatedSection";
-import { title, textLeft } from "@/components/animated/animations";
-
-interface SectionTitleProps {
-    badge?: string;
-    title: string;
-    description?: string;
-}
-
-export function TitleSection({badge, title, description}: SectionTitleProps) {
-    return (
-        <div className="mb-10">
-        {/* Renderiza o span apenas se a prop 'badge' existir */}
-        {badge && (
-            <span className="text-primary font-bold tracking-widest uppercase text-sm">
-            {badge}
-            </span>
-        )}
-
-        <AnimatedTitle variants={textLeft} className="font-display text-4xl font-extrabold mt-2 text-slate-900 dark:text-white">
-            {title}
-        </AnimatedTitle>
-
-        {/* Elemento de design padrão */}
-        <AnimatedSection variants={textLeft}>
-          <div className="h-1 w-25 mt-2 bg-primary rounded-full"></div>
-          <div className="h-1 w-10 mt-2 bg-primary rounded-full"></div>
-        </AnimatedSection>
-
-        {/* Renderiza a descrição apenas se a prop 'description' existir */}
-        {description && (
-            <p className="mt-4 text-slate-600 dark:text-slate-400 max-w-2xl text-lg leading-relaxed">
-            {description}
-            </p>
-        )}
-    </div>
-    )
+interface SectionTitleProps { badge?: string; title: string; description?: string; }
+export function TitleSection({ badge, title, description }: SectionTitleProps) {
+  return <div className="mb-12 max-w-2xl">{badge && <p className="mb-3 text-sm font-extrabold uppercase tracking-[.16em] text-primary">{badge}</p>}<h2 className="font-display text-4xl font-extrabold tracking-[-.04em] text-slate-950 sm:text-5xl dark:text-white">{title}</h2>{description && <p className="mt-5 text-lg leading-8 text-slate-600 dark:text-slate-400">{description}</p>}</div>;
 }

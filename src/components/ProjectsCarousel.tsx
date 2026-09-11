@@ -3,6 +3,7 @@
 import useEmblaCarousel from "embla-carousel-react"
 import Autoplay from "embla-carousel-autoplay"
 import { useCallback } from "react"
+import { ArrowLeft, ArrowRight } from "lucide-react"
 import { CardProject } from "@/components/card-project"
 import { Project } from "@/types/projects"
 import { useMediaQuery } from "./carousel-mobile"
@@ -13,7 +14,7 @@ interface Props {
 
 export default function ProjectsCarousel({ projects }: Props) {
 
-  const isMobile = useMediaQuery("(max-width: 768px)")
+  const isMobile = useMediaQuery("(max-width: 768px)") 
 
   const autoplay = Autoplay({
     delay: 4000,
@@ -38,19 +39,21 @@ export default function ProjectsCarousel({ projects }: Props) {
   return (
     <div>
 
-      <div className="flex justify-end gap-2 mb-8">
+      <div className="mb-8 flex justify-end gap-2">
         <button
           onClick={scrollPrev}
-          className="p-2 hover:bg-slate-900/10 dark:hover:bg-slate-50/10 rounded-full lg:hidden"
+          aria-label="Projeto anterior"
+          className="rounded-full border border-slate-200 p-2.5 transition hover:border-primary hover:text-primary dark:border-slate-700"
         >
-          <i className="las la-angle-left la-2x"></i>
+          <ArrowLeft size={19} />
         </button>
 
         <button
           onClick={scrollNext}
-          className="p-2 hover:bg-slate-900/10 dark:hover:bg-slate-50/10 rounded-full lg:hidden"
+          aria-label="Próximo projeto"
+          className="rounded-full border border-slate-200 p-2.5 transition hover:border-primary hover:text-primary dark:border-slate-700"
         >
-          <i className="las la-angle-right la-2x"></i>
+          <ArrowRight size={19} />
         </button>
       </div>
 

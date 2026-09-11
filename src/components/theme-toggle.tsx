@@ -8,7 +8,7 @@ export function ThemeToggle() {
 
     useEffect(() => {
         const savedTheme = localStorage.getItem("theme") as "light" | "dark" | null;
-        const systemTheme = window.matchMedia("(prefers-color-shema: dark)").matches ? "dark" : "light";
+        const systemTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
 
         const inicialTheme = savedTheme || systemTheme;
         setTheme(inicialTheme);
