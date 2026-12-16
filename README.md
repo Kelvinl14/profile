@@ -51,15 +51,14 @@ Cada projeto contém descrição, tecnologias utilizadas e links para visualiza�
 Você pode visualizar o portfólio online através do link:
 
 ```
-https://seu-site.com
+https://www.kelvyn.me
 ```
 
 ## 📫 Contato
 
 Caso queira entrar em contato ou saber mais sobre os projetos:
 
-* GitHub: https://github.com/seu-usuario
-* LinkedIn: https://linkedin.com/in/seu-perfil
+* LinkedIn: [LinkedIn](https://www.linkedin.com/in/kelvyn-le%C3%B4ncio-andrade-lima-11701b282/)
 
 ---
 
